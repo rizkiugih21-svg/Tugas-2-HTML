@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Club SMKN 1 Subang</title>
+</head>
+<body>
+<!--header adalah kepala, h1 adalah judul, p adalah paragraf, strong adalah teks tebal -->
+<header>
+    <h1>Coding Club SMKN 1 Subang</h1>
+    <p><strong>Belajar, Berkarya, dan Berkembang Bersama Teknologi.</strong></p>
+</header>
+<!-- navigasi adalah berpindah halaman dari 1 ke 2 misalnya, a adalah untuk membuat link  -->
+<nav>
+    <a href="#beranda">Beranda</a> |
+    <a href="#tentang">Tentang</a> |
+    <a href="#kegiatan">Kegiatan</a> |
+    <a href="#jadwal">Jadwal</a> |
+    <a href="#daftar">Daftar</a>
+</nav>
+<!-- main itu konten utama -->
+<main>
+<!-- section adalah bagian konten tertentu, h2 adalah subjudul, p adalah paragraf,  img untuk menampilkan gambar -->
+<section id="beranda">
+    <h2>Belajar Coding Mulai dari Sekarang</h2>
+    <p>
+        Coding Club SMKN 1 Subang adalah tempat untuk belajar pemrograman,
+        mengembangkan kreativitas, dan membuat berbagai proyek teknologi
+        bersama teman-teman.
+    </p>
+
+    <img src="download (1).jpeg" alt="jokowey sedang melakukan coding" width="200px">
+
+    <p><a href="#daftar">Daftar Sekarang</a></p>
+</section>
+<!-- section adalah bagian dari konten tertentu,h2 buat subjudul, p buat paragraf -->
+<section id="tentang">
+    <h2>Tentang Coding Club</h2>
+
+    <p>
+        Coding Club merupakan kegiatan yang membantu siswa mengenal dunia
+        pemrograman dan teknologi. Di sini siswa dapat belajar coding secara
+        bertahap mulai dari dasar hingga membuat proyek sederhana.
+    </p>
+
+    <p>
+        Selain meningkatkan kemampuan teknis, Coding Club juga melatih
+        kreativitas, kerja sama, komunikasi, dan kemampuan memecahkan masalah.
+        Dengan mengikuti kegiatan ini, siswa dapat memiliki pengalaman yang
+        berguna untuk sekolah maupun dunia kerja.
+    </p>
+</section>
+<!-- section untuk bagian dari konten, h2 untuk subjudul, ul untuk daftar tidak berurutan, li unntuk item daftar -->
+<section>
+    <h2>Apa yang Dipelajari</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Pemrograman Web</li>
+        <li>Git dan GitHub</li>
+    </ul>
+</section>
+<!-- section untuk bagian dari konten, h2 untuk subjudul, ol untuk daftar berurutan, li untuk item daftar -->
+<section>
+    <h2>Alur Mengikuti Coding Club</h2>
+
+    <ol>
+        <li>Mengisi formulir pendaftaran</li>
+        <li>Mengikuti pertemuan pertama</li>
+        <li>Belajar dasar pemrograman</li>
+        <li>Membuat proyek sederhana</li>
+        <li>Presentasi hasil proyek</li>
+    </ol>
+</section>
+<!-- section untuk bagian dari konten, h2 untuk subjudul, article untuk artikel, h3 untuk subsubjudul, p untuk paragraf -->
+<section id="kegiatan">
+    <h2>Kegiatan Coding Club</h2>
+
+    <article>
+        <h3>Belajar HTML</h3>
+        <p>
+            Mempelajari dasar HTML untuk membuat struktur halaman website
+            dengan tag-tag HTML yang sesuai.
+        </p>
+    </article>
+<!-- article untuk artikel, h3 untuk subsubjudul, p untuk paragraf -->
+    <article>
+        <h3>Membuat Website</h3>
+        <p>
+            Membuat website sederhana dengan menerapkan materi pemrograman
+            web yang sudah dipelajari.
+        </p>
+    </article>
+<!-- article untuk artikel, h3 untuk subsubjudul, p untuk paragraf -->
+    <article>
+        <h3>Project Showcase</h3>
+        <p>
+            Menampilkan dan mempresentasikan hasil proyek yang telah dibuat
+            kepada anggota Coding Club lainnya.
+        </p>
+    </article>
+</section>
+<!-- section untuk bagian dari konten, h2 untuk subjudul, table untuk tabel, tr untuk baris, th untuk header tabel, td untuk sel -->
+<section id="jadwal">
+    <h2>Jadwal Kegiatan</h2>
+
+    <table border="1">
+        <tr>
+            <th>Hari</th>
+            <th>Kegiatan</th>
+            <th>Jam</th>
+            <th>Tempat</th>
+        </tr>
+
+        <tr>
+            <td>Senin</td>
+            <td>Belajar HTML</td>
+            <td>15.00 - 16.30</td>
+            <td>Lab RPL</td>
+        </tr>
+
+        <tr>
+            <td>Rabu</td>
+            <td>Pemrograman Web</td>
+            <td>15.00 - 16.30</td>
+            <td>Lab RPL</td>
+        </tr>
+
+        <tr>
+            <td>Jumat</td>
+            <td>Project Coding</td>
+            <td>13.30 - 15.00</td>
+            <td>Lab RPL</td>
+        </tr>
+    </table>
+</section>
+<!-- section untuk bagian dari konten, h2 untuk subjudul, form untuk formulir, p untuk paragraf, label untuk keterangan nama input, br untuk baris baru, input untuk inputan, option untuk pilihan, textarea untuk area teks, button untuk tombol -->
+<section id="daftar">
+    <h2>Form Pendaftaran</h2>
+
+    <form>
+
+        <p>
+            <label for="nama">Nama Lengkap:</label><br>
+            <input type="text" id="nama" name="nama" required>
+        </p>
+
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            <label for="kelas">Kelas:</label><br>
+            <select id="kelas" name="kelas">
+                <option value="X RPL 1">X RPL 1</option>
+                <option value="X RPL 2">X RPL 2</option>
+                <option value="XI RPL 1">XI RPL 1</option>
+                <option value="XI RPL 2">XI RPL 2</option>
+            </select>
+        </p>
+
+        <p>
+            <label>Jenis Kelamin:</label><br>
+
+            <input type="radio" id="laki" name="jenis_kelamin" value="Laki-laki">
+            <label for="laki">Laki-laki</label><br>
+
+            <input type="radio" id="perempuan" name="jenis_kelamin" value="Perempuan">
+            <label for="perempuan">Perempuan</label>
+        </p>
+
+        <p>
+            <label>Minat yang ingin dipelajari:</label><br>
+
+            <input type="checkbox" id="web" name="minat" value="Web Development">
+            <label for="web">Web Development</label><br>
+
+            <input type="checkbox" id="game" name="minat" value="Game Development">
+            <label for="game">Game Development</label><br>
+
+            <input type="checkbox" id="uiux" name="minat" value="UI/UX">
+            <label for="uiux">UI/UX</label><br>
+
+            <input type="checkbox" id="mobile" name="minat" value="Mobile Development">
+            <label for="mobile">Mobile Development</label>
+        </p>
+
+        <p>
+            <label for="alasan">Alasan ingin bergabung:</label><br>
+            <textarea id="alasan" name="alasan" rows="5" cols="40"></textarea>
+        </p>
+
+        <button type="submit">Daftar</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</section>
+
+</main>
+<!-- footer untuk bagian bawah halaman , p adalah paragraf-->
+<footer>
+    <p>Coding Club SMKN 1 Subang</p>
+    <p>Rekayasa Perangkat Lunak © 2026 Coding Club SMKN 1 Subang</p>
+</footer>
+
+</body>
+</html>

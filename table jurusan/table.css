@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+}
+
+.beranda {
+    background-color: blue;
+    
+}
+.rpl {
+    background-color: rgba(0, 183, 255, 0.808);
+}
+.tkj {
+    background-color: rgb(217, 255, 0);
+}
+.dkv {
+    background-color: rgba(255, 0, 72, 0.872);
+}
+.tpm {
+    background-color: rgb(255, 115, 0);
+}
+.tsm {
+    background-color: rgb(0, 255, 153);
+}
+
+nav {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap:wrap;
+    background: white;
+    padding: 10px;
+}
+h1 {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
